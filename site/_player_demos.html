@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>播放器候选对比</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/shikwasa@2/dist/style.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css">
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; padding: 48px 32px 72px;
+    background: radial-gradient(120% 90% at 50% 0%, #2a0f12 0%, #150b0c 55%, #0b0708 100%);
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    color: #f2e9e9;
+  }
+  h1 { font-size: 22px; font-weight: 600; letter-spacing: .04em; margin: 0 0 6px; }
+  .sub { color: #a89494; font-size: 13px; margin-bottom: 36px; }
+  section { max-width: 980px; margin: 0 auto 48px; }
+  .label { font-size: 12px; letter-spacing: .18em; color: #c96a6a; text-transform: uppercase; margin-bottom: 12px; }
+  .note { color: #8f7c7c; font-size: 12px; margin-top: 10px; line-height: 1.7; }
+  .frame { background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.07); border-radius: 16px; padding: 18px; }
+  #shikwasa { max-width: 720px; }
+  #aplayer { max-width: 720px; }
+  .aplayer { background: #1b1414; }
+</style>
+</head>
+<body>
+  <h1>底部播放器候选</h1>
+  <div class="sub">同一个电台流（SomaFM Groove Salad），同一套深色背景，只换播放器。</div>
+
+  <section>
+    <div class="label">01 · Shikwasa（MIT）</div>
+    <div class="frame"><div id="shikwasa"></div></div>
+    <div class="note">横向单条，封面 + 标题 + 倍速 + 快退快进；原生支持直播流，底部固定只需改一个参数。</div>
+  </section>
+
+  <section>
+    <div class="label">02 · APlayer（MIT）</div>
+    <div class="frame"><div id="aplayer"></div></div>
+    <div class="note">经典卡片式，可折叠播放列表，主题色可换；风格偏素，胜在稳定和配置简单。</div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/shikwasa@2/dist/shikwasa.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script>
+  <script>
+    new Shikwasa.Player({
+      container: () => document.getElementById('shikwasa'),
+      audio: {
+        title: 'Groove Salad',
+        artist: 'SomaFM · 直播',
+        src: 'https://ice5.somafm.com/groovesalad-128-mp3'
+      },
+      themeColor: '#e0303a',
+      theme: 'dark',
+      fixed: { type: 'static' }
+    });
+
+    new APlayer({
+      container: document.getElementById('aplayer'),
+      theme: '#e0303a',
+      lrcType: 0,
+      listFolded: true,
+      audio: [{
+        name: 'Groove Salad',
+        artist: 'SomaFM · 直播',
+        url: 'https://ice5.somafm.com/groovesalad-128-mp3',
+        cover: ''
+      }]
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f9f9f9">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>致谢 - Kisstr</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+        }
+        .container { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+        h1 { text-align: center; color: #111; border-bottom: 2px solid #eaeaea; padding-bottom: 10px; font-size: 24px; }
+        h2 { color: #222; margin-top: 28px; border-bottom: 1px solid #eee; padding-bottom: 5px; font-size: 18px; }
+        p { margin: 10px 0; text-align: justify; }
+        ul { margin: 8px 0 8px 22px; }
+        li { margin: 6px 0; }
+        .name { font-weight: 600; color: #111; }
+        .meta { color: #777; font-size: 13px; }
+        .back-btn {
+            display: inline-block; margin-bottom: 20px; padding: 8px 16px;
+            background-color: #0070f3; color: #fff; text-decoration: none;
+            border-radius: 5px; font-size: 14px;
+        }
+        .back-btn:hover { background-color: #0051cb; }
+        .note { color: #777; font-size: 13px; margin-top: 30px; padding-top: 15px; border-top: 1px solid #eaeaea; }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .container { padding: 20px 16px; border-radius: 0; min-height: 100vh; }
+            h1 { font-size: 20px; }
+            h2 { font-size: 16px; }
+            p, li { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <a href="../index.html" target="kisstr_home" class="back-btn" onclick="event.preventDefault(); window.open('../index.html', 'kisstr_home');">← 返回主页</a>
+    <h1>致谢</h1>
+
+    <p>本站是个人整理的兴趣项目，界面、交互和功能上参考、使用或受益于下面这些公开项目与资源。按用途分组，把名字、作者和许可一并列出，方便追溯。</p>
+
+    <h2>一、代码与交互参考</h2>
+    <ul>
+        <li><span class="name">Folia</span>（仓库名 folia-major，作者 chthollyphile，AGPL-3.0）——底部音乐律动条参考了它的「莫奈（Monet）」歌词可视化样式：频谱柱的绘制、播放时的起伏节奏与淡入处理，都按这个样式重写并缩小到导航页的尺寸。</li>
+        <li><span class="name">Umami</span>（umami-software/umami，MIT）——站点访问统计脚本，用来看看页面有没有人访问，不收集个人身份信息。</li>
+    </ul>
+
+    <h2>二、字体</h2>
+    <p>全站字体通过 Google Fonts 加载，为 SIL Open Font License 1.1 授权。目前只加载并用到一个字族：Noto Sans SC，页脚「Kisstr」品牌字的 900 字重就是它。</p>
+    <ul>
+        <li><span class="name">Noto Sans SC</span>（Google）——页脚品牌字，900 字重。</li>
+    </ul>
+
+    <h2>三、音频与电台</h2>
+    <p>站内电台播放的是各电台公开的直播流，音频版权归各电台所有，本站只做嵌入播放，不转存、不下载。</p>
+    <ul>
+        <li><span class="name">SomaFM</span>——Groove Salad、Bossa、Vaporwaves 等频道。</li>
+        <li><span class="name">VRT</span>——Klara、MNM、Radio 1 等比利时公共广播频道。</li>
+    </ul>
+
+    <h2>四、内容与素材</h2>
+    <ul>
+        <li>站内所有外链的名称与简介，来自各网站官网和公开资料，版权归原网站所有。</li>
+        <li>壁纸图片版权归各原作者；如权利人认为使用不当，可通过免责声明页的邮箱联系，我会尽快撤下。</li>
+        <li>图标为手写的内联 SVG，图片图标的造型参考了 Material Design 图标风格，未直接引用其代码。</li>
+    </ul>
+
+    <p class="note">这份清单会随站点更新继续补充。如果发现漏记了某个项目，欢迎通过免责声明页的邮箱告诉我。</p>
+</div>
+</body>
+</html>
