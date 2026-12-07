@@ -5474,7 +5474,7 @@ window.KISSTR_DATA_REST = [
     ]
   },
   {
-    "name": "历史档案",
+    "name": "研究数据库",
     "subcategories": [
       {
         "name": "空难 · 官方与综合",
@@ -5630,12 +5630,7 @@ window.KISSTR_DATA_REST = [
             "description": "海事档案 MCP 服务，可跨 7 个沉船库检索 1497-1874 年记录"
           }
         ]
-      }
-    ]
-  },
-  {
-    "name": "研究数据库",
-    "subcategories": [
+      },
       {
         "name": "灾难与冲突",
         "links": [
