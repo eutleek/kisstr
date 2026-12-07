@@ -5477,6 +5477,136 @@ window.KISSTR_DATA_REST = [
     "name": "研究数据库",
     "subcategories": [
       {
+        "name": "灾难与冲突",
+        "links": [
+          {
+            "name": "EM-DAT",
+            "url": "https://www.emdat.be/",
+            "description": "灾害研究基石，按影响阈值收录大规模灾难"
+          },
+          {
+            "name": "DesInventar",
+            "url": "https://www.desinventar.net/",
+            "description": "不设阈值，记录地方性小规模损失"
+          },
+          {
+            "name": "加拿大灾难数据库",
+            "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/cndn-dsstr-dtbs/index-en.aspx",
+            "description": "1900 年以来 1000+ 起影响加拿大人的事件"
+          },
+          {
+            "name": "UCDP",
+            "url": "https://ucdp.uu.se/",
+            "description": "乌普萨拉冲突数据项目，1946 年至今的武装冲突与死亡人数"
+          }
+        ]
+      },
+      {
+        "name": "历史与人文",
+        "links": [
+          {
+            "name": "CBDB",
+            "url": "https://cbdb.fas.harvard.edu/",
+            "description": "中国历代人物传记资料库，支持空间与社会网络分析"
+          },
+          {
+            "name": "中研院档案",
+            "url": "https://archives.sinica.edu.tw/",
+            "description": "内阁大库档案，含明代文书与清代档案"
+          },
+          {
+            "name": "引得",
+            "url": "https://www.inindex.com/",
+            "description": "CBDB、历代文献、地名沿革、职官与机构五个数据库的检索平台"
+          },
+          {
+            "name": "龙泉司法档案博物馆",
+            "url": "https://lqsfda.lsfy.gov.cn/",
+            "description": "晚清民国基层司法档案，17000+ 卷宗、88 万页"
+          }
+        ]
+      },
+      {
+        "name": "科研数据仓储",
+        "links": [
+          {
+            "name": "Zenodo",
+            "url": "https://zenodo.org/",
+            "description": "CERN 支持的开放科研数据与代码仓储"
+          },
+          {
+            "name": "Dryad",
+            "url": "https://datadryad.org/",
+            "description": "专注可发现、可复用、可引用的科研数据"
+          },
+          {
+            "name": "Figshare",
+            "url": "https://figshare.com/",
+            "description": "多学科数据发布平台"
+          }
+        ]
+      },
+      {
+        "name": "网络文化与司法",
+        "links": [
+          {
+            "name": "Internet Archive",
+            "url": "https://archive.org/",
+            "description": "1996 年以来互联网信息保存，含 Wayback Machine"
+          },
+          {
+            "name": "LC Web Archiving",
+            "url": "https://www.loc.gov/programs/web-archiving/",
+            "description": "美国国会图书馆网络文化档案 WCWA"
+          },
+          {
+            "name": "Torture FOIA Database",
+            "url": "https://www.thetorturedatabase.org/",
+            "description": "10 万页 FOIA 取得的审讯与酷刑政策文件"
+          },
+          {
+            "name": "ICPSR / NACJD",
+            "url": "https://www.icpsr.umich.edu/",
+            "description": "3822 项研究、190 万变量的刑事司法数据档案"
+          }
+        ]
+      },
+      {
+        "name": "不平等测量",
+        "links": [
+          {
+            "name": "WID",
+            "url": "https://wid.world/",
+            "description": "1800-2024 年收入与财富分配序列"
+          },
+          {
+            "name": "WIID",
+            "url": "https://www.wider.unu.edu/project/world-income-inequality-database-wiid",
+            "description": "最全面的跨国收入不平等统计"
+          }
+        ]
+      },
+      {
+        "name": "社会调查",
+        "links": [
+          {
+            "name": "World Values Survey",
+            "url": "https://www.worldvaluessurvey.org/",
+            "description": "覆盖 100 多个国家的价值观与政治态度长期调查"
+          },
+          {
+            "name": "IPUMS",
+            "url": "https://www.ipums.org/",
+            "description": "明尼苏达大学的人口普查与调查微观数据平台"
+          },
+          {
+            "name": "Human Rights Studies",
+            "url": "https://www.amdigital.co.uk/",
+            "description": "Adam Matthew 的人权研究原始档案库，机构订阅"
+          }
+        ]
+      },
+      {
         "name": "空难 · 官方与综合",
         "links": [
           {
@@ -5628,136 +5758,6 @@ window.KISSTR_DATA_REST = [
             "name": "chuk-mcp-maritime-archives",
             "url": "https://github.com/chrishayuk/chuk-mcp-maritime-archives",
             "description": "海事档案 MCP 服务，可跨 7 个沉船库检索 1497-1874 年记录"
-          }
-        ]
-      },
-      {
-        "name": "灾难与冲突",
-        "links": [
-          {
-            "name": "EM-DAT",
-            "url": "https://www.emdat.be/",
-            "description": "灾害研究基石，按影响阈值收录大规模灾难"
-          },
-          {
-            "name": "DesInventar",
-            "url": "https://www.desinventar.net/",
-            "description": "不设阈值，记录地方性小规模损失"
-          },
-          {
-            "name": "加拿大灾难数据库",
-            "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/cndn-dsstr-dtbs/index-en.aspx",
-            "description": "1900 年以来 1000+ 起影响加拿大人的事件"
-          },
-          {
-            "name": "UCDP",
-            "url": "https://ucdp.uu.se/",
-            "description": "乌普萨拉冲突数据项目，1946 年至今的武装冲突与死亡人数"
-          }
-        ]
-      },
-      {
-        "name": "历史与人文",
-        "links": [
-          {
-            "name": "CBDB",
-            "url": "https://cbdb.fas.harvard.edu/",
-            "description": "中国历代人物传记资料库，支持空间与社会网络分析"
-          },
-          {
-            "name": "中研院档案",
-            "url": "https://archives.sinica.edu.tw/",
-            "description": "内阁大库档案，含明代文书与清代档案"
-          },
-          {
-            "name": "引得",
-            "url": "https://www.inindex.com/",
-            "description": "CBDB、历代文献、地名沿革、职官与机构五个数据库的检索平台"
-          },
-          {
-            "name": "龙泉司法档案博物馆",
-            "url": "https://lqsfda.lsfy.gov.cn/",
-            "description": "晚清民国基层司法档案，17000+ 卷宗、88 万页"
-          }
-        ]
-      },
-      {
-        "name": "科研数据仓储",
-        "links": [
-          {
-            "name": "Zenodo",
-            "url": "https://zenodo.org/",
-            "description": "CERN 支持的开放科研数据与代码仓储"
-          },
-          {
-            "name": "Dryad",
-            "url": "https://datadryad.org/",
-            "description": "专注可发现、可复用、可引用的科研数据"
-          },
-          {
-            "name": "Figshare",
-            "url": "https://figshare.com/",
-            "description": "多学科数据发布平台"
-          }
-        ]
-      },
-      {
-        "name": "网络文化与司法",
-        "links": [
-          {
-            "name": "Internet Archive",
-            "url": "https://archive.org/",
-            "description": "1996 年以来互联网信息保存，含 Wayback Machine"
-          },
-          {
-            "name": "LC Web Archiving",
-            "url": "https://www.loc.gov/programs/web-archiving/",
-            "description": "美国国会图书馆网络文化档案 WCWA"
-          },
-          {
-            "name": "Torture FOIA Database",
-            "url": "https://www.thetorturedatabase.org/",
-            "description": "10 万页 FOIA 取得的审讯与酷刑政策文件"
-          },
-          {
-            "name": "ICPSR / NACJD",
-            "url": "https://www.icpsr.umich.edu/",
-            "description": "3822 项研究、190 万变量的刑事司法数据档案"
-          }
-        ]
-      },
-      {
-        "name": "不平等测量",
-        "links": [
-          {
-            "name": "WID",
-            "url": "https://wid.world/",
-            "description": "1800-2024 年收入与财富分配序列"
-          },
-          {
-            "name": "WIID",
-            "url": "https://www.wider.unu.edu/project/world-income-inequality-database-wiid",
-            "description": "最全面的跨国收入不平等统计"
-          }
-        ]
-      },
-      {
-        "name": "社会调查",
-        "links": [
-          {
-            "name": "World Values Survey",
-            "url": "https://www.worldvaluessurvey.org/",
-            "description": "覆盖 100 多个国家的价值观与政治态度长期调查"
-          },
-          {
-            "name": "IPUMS",
-            "url": "https://www.ipums.org/",
-            "description": "明尼苏达大学的人口普查与调查微观数据平台"
-          },
-          {
-            "name": "Human Rights Studies",
-            "url": "https://www.amdigital.co.uk/",
-            "description": "Adam Matthew 的人权研究原始档案库，机构订阅"
           }
         ]
       }
