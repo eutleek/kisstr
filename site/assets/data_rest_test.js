@@ -33920,6 +33920,16 @@ window.KISSTR_DATA_REST = [
             "name": "Foliate",
             "url": "https://johnfactotum.github.io/foliate/",
             "description": "高颜值开源 EPUB 阅读器，支持标注与 TTS"
+          },
+          {
+            "name": "Olib 电脑端",
+            "url": "https://www.11xy.cn/projects/olib-%E7%94%B5%E8%84%91%E7%AB%AF",
+            "description": "免费开源的图书桌面客户端，搜书下载、本地书架、格式转换、局域网传书"
+          },
+          {
+            "name": "Olib 手机端",
+            "url": "https://www.11xy.cn/projects/olib-mobile",
+            "description": "Olib 移动端，多源搜书与离线阅读，可连微信读书接着读并生成阅读报告"
           }
         ]
       },
