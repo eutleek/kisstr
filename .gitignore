@@ -13,9 +13,8 @@
 *.zip
 链接体检报告_*.xlsx
 
-# privacy: local docs & readme stay local only
+# privacy: local docs stay local only
 docs/
-README.md
 
 # dependencies
 node_modules/
