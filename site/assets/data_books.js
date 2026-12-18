@@ -43,17 +43,57 @@ window.KISSTR_DATA_BOOKS = [
           {
             "name": "安娜的档案",
             "url": "https://annas-archive.gl/",
-            "description": "✅ 可以直连，官网直连不受限"
+            "description": "⛔ 已停运"
           },
           {
-            "name": "安娜的档案",
-            "url": "https://annas-archive.pk/",
-            "description": "⚠️ 官网直连受限，需使用其他方式访问"
+            "name": "Z-Library 镜像（fuckfbi.ru）",
+            "url": "https://fuckfbi.ru/",
+            "description": "Z-Library 镜像入口，可搜书下载电子书"
           },
           {
-            "name": "安娜的档案",
-            "url": "https://zh.annas-archive.gd/",
-            "description": "⚠️ 官网直连受限，需使用其他方式访问"
+            "name": "WeLib",
+            "url": "https://welib.gl/",
+            "description": "4300 万本书 + 9800 万篇论文，全部免费开放"
+          },
+          {
+            "name": "1lib.sk（Z-Library 镜像）",
+            "url": "https://1lib.sk/s",
+            "description": "Z-Library 镜像域名，搜书入口"
+          },
+          {
+            "name": "LibGen 读秀种子库",
+            "url": "https://libgen.bz/torrents/dixiu/",
+            "description": "LibGen 的读秀图书种子目录，可按合集整批下载"
+          },
+          {
+            "name": "OceanofPDF",
+            "url": "https://oceanofpdf.com/",
+            "description": "免费下载小说、畅销书与杂志的 PDF/ePub"
+          },
+          {
+            "name": "SLUM 影子图书馆监控",
+            "url": "https://open-slum.org/",
+            "description": "实时监测安娜、LibGen、Z-Library 等影子图书馆的存活状态"
+          },
+          {
+            "name": "安娜的档案镜像（.mx）",
+            "url": "https://annas-archive.mx/",
+            "description": "安娜的档案镜像站，可搜 1400 万+ 书籍与论文"
+          },
+          {
+            "name": "ePDF.pub",
+            "url": "https://epdf.pub/",
+            "description": "免费 PDF 电子书与文档分享，支持在线预览下载"
+          },
+          {
+            "name": "PDFCoffee",
+            "url": "https://pdfcoffee.com/",
+            "description": "用户上传的 PDF/Word/PPT 文档分享站，免费查看下载"
+          },
+          {
+            "name": "Ebook PDF",
+            "url": "https://ebookpdf.com/",
+            "description": "免费电子书 PDF 搜索引擎，收录教材、论文与经典读物"
           },
           {
             "name": "Olib 电脑端",
