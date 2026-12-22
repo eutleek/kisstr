@@ -435,5 +435,11 @@ window.KISSTR_DATA_TOC = [
     "subcategories": [],
     "__file": "assets/data/cat-63.js",
     "__pending": true
+  },
+  {
+    "name": "AI 提示词",
+    "subcategories": [],
+    "__file": "assets/data/cat-64.js",
+    "__pending": true
   }
 ];

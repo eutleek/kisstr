@@ -1,6 +1,6 @@
 # Kisstr
 
-书影音 · 优质网站收藏导航站。单页导航 + 63 个网站分类（数据按标签拆分、点击按需加载）+ 书籍页 + 9 个名著人物关系图谱 + 4 个创作者榜单页，纯静态、零构建，部署于 Cloudflare Workers。
+书影音 · 优质网站收藏导航站。单页导航 + 64 个网站分类（数据按标签拆分、点击按需加载）+ 书籍页 + 9 个名著人物关系图谱 + 4 个创作者榜单页，纯静态、零构建，部署于 Cloudflare Workers。
 
 官网：<https://kisstr.com>
 
@@ -17,7 +17,7 @@
 
 ## 特性
 
-- **64 个标签**：书籍 + 63 个网站分类，分类累计 10592 条链接，书籍 65 条
+- **65 个标签**：书籍 + 64 个网站分类，分类累计 10636 条链接，书籍 65 条
 - **按需加载**：首屏只加载目录骨架和书籍，点标签时才拉对应分类文件（单个 1.3KB～31KB），搜索时并发加载全部分片
 - **2 种布局**：Minimal（清晰） / Magazine（杂志）
 - **67 张单字名壁纸**（2560×1440 WebP + 300×169 缩略图，编号 01～69 有跳号），默认从「荷 / 墨 / 锦 / 庭 / 契」五张中随机
@@ -38,9 +38,9 @@ site/                       # 部署根目录（wrangler assets.directory = "sit
 │                           # sanguo / shuihu / xyj / zyf / zyssnh
 ├── 4 个榜单页              # instagram / tiktok / x / youtube_creators
 ├── assets/
-│   ├── data_toc.js         # 目录骨架：64 项，含 __file 与 __pending 标记
+│   ├── data_toc.js         # 目录骨架：65 项，含 __file 与 __pending 标记
 │   ├── data_books.js       # 书籍页数据
-│   ├── data/cat-01.js … cat-63.js   # 63 个分类分片
+│   ├── data/cat-01.js … cat-64.js   # 64 个分类分片
 │   ├── data_rest_test.js   # 测试页整包数据
 │   ├── doc_pages.js        # 免责声明与致谢正文
 │   └── music/              # 3 首本地音乐（mp3 + 封面 + lrc）
