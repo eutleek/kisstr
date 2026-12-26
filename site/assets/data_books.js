@@ -253,7 +253,7 @@ window.KISSTR_DATA_BOOKS = [
           {
             "name": "苦瓜书盘",
             "url": "https://kgbook.com/",
-            "description": ""
+            "description": "电子书资源站点"
           },
           {
             "name": "维基文库",
@@ -263,12 +263,12 @@ window.KISSTR_DATA_BOOKS = [
           {
             "name": "PDF Books World",
             "url": "https://pdfbooksworld.com/",
-            "description": ""
+            "description": "PDF 电子书站点"
           },
           {
             "name": "Free-Ebooks.net",
             "url": "https://free-ebooks.net/",
-            "description": ""
+            "description": "免费电子书站点"
           },
           {
             "name": "BookBoon",

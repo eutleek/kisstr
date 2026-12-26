@@ -9,24 +9,43 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="TikTok 热门创作者与平台账号导航">
 <title>TikTok - Kisstr</title>
+<script>
+/* 存储容错：部分手机浏览器或内置 WebView 会禁用/限制 localStorage。
+   任何一次读写抛错都不应中断后面的页面初始化与渲染。 */
+window.safeStorage = {
+  get: function (key) { try { return window.localStorage.getItem(key); } catch (e) { return null; } },
+  set: function (key, value) { try { window.localStorage.setItem(key, value); return true; } catch (e) { return false; } },
+  remove: function (key) { try { window.localStorage.removeItem(key); return true; } catch (e) { return false; } }
+};
+</script>
+<link rel="canonical" href="https://kisstr.com/tiktok_creators.html">
+<meta property="og:title" content="TikTok - Kisstr">
+<meta property="og:description" content="TikTok 热门创作者与平台账号导航">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kisstr.com/tiktok_creators.html">
+<meta property="og:image" content="https://kisstr.com/thumbs/05_%E8%8D%B7.webp">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700;900&family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&family=Noto+Serif+SC:wght@500;700;900&display=swap" rel="stylesheet">
 <script>
 (function initColors() {
   const layoutDefaultVersion = 'v143-magazine-default';
-  if (localStorage.getItem('layoutDefaultVersion') !== layoutDefaultVersion) {
-    localStorage.setItem('layout', 'minimal');
-    localStorage.setItem('layoutDefaultVersion', layoutDefaultVersion);
+  if (safeStorage.get('layoutDefaultVersion') !== layoutDefaultVersion) {
+    safeStorage.set('layout', 'minimal');
+    safeStorage.set('layoutDefaultVersion', layoutDefaultVersion);
   }
 
-  const savedLayout = localStorage.getItem('layout') || 'minimal';
+  const savedLayout = safeStorage.get('layout') || 'minimal';
   const backgroundStorageKey = 'kisstr_background_picker_selection_v1';
   let savedBackgroundOption = null;
   let isSavedImageBackground = false;
   let shouldUseImageBackground = false;
 try {
-    const savedBackground = localStorage.getItem(backgroundStorageKey);
+    const savedBackground = safeStorage.get(backgroundStorageKey);
     savedBackgroundOption = savedBackground ? JSON.parse(savedBackground) : null;
     isSavedImageBackground = !!(savedBackgroundOption && savedBackgroundOption.type === 'image' && savedBackgroundOption.url);
     shouldUseImageBackground = isSavedImageBackground || !savedBackgroundOption;
@@ -57,7 +76,7 @@ try {
     return;
   }
 
-  const savedTheme = localStorage.getItem('theme_' + savedLayout) || 'white';
+  const savedTheme = safeStorage.get('theme_' + savedLayout) || 'white';
   const themeColors = {
     'white': '#f5f5f7',
     'dawn': '#fff5f5',
@@ -6437,7 +6456,7 @@ try {
 <body class="layout-minimal">
 <script>
   (function() {
-    var saved = localStorage.getItem('layout') || 'minimal';
+    var saved = safeStorage.get('layout') || 'minimal';
     if (saved === 'clear') {
       document.body.classList.add('layout-minimal', 'layout-clear');
     } else {
@@ -6445,7 +6464,7 @@ try {
     }
 
     try {
-      var savedBackground = localStorage.getItem('kisstr_background_picker_selection_v1');
+      var savedBackground = safeStorage.get('kisstr_background_picker_selection_v1');
       var option = savedBackground ? JSON.parse(savedBackground) : null;
       if (!option || (option && option.type === 'image' && option.url)) {
         var bgImageValue = '';
@@ -7705,7 +7724,20 @@ const imageBackgrounds = [
     { id: '依', name: '依', url: 'wallpapers/51_依.webp', thumb: 'thumbs/51_依.webp' },
     { id: '阑', name: '阑', url: 'wallpapers/52_阑.webp', thumb: 'thumbs/52_阑.webp' },
     { id: '汐', name: '汐', url: 'wallpapers/53_汐.webp', thumb: 'thumbs/53_汐.webp' },
-    { id: '黛', name: '黛', url: 'wallpapers/54_黛.webp', thumb: 'thumbs/54_黛.webp' }
+    { id: '黛', name: '黛', url: 'wallpapers/54_黛.webp', thumb: 'thumbs/54_黛.webp' },
+    { id: '婉', name: '婉', url: 'wallpapers/56_婉.webp', thumb: 'thumbs/56_婉.webp' },
+    { id: '歌', name: '歌', url: 'wallpapers/57_歌.webp', thumb: 'thumbs/57_歌.webp' },
+    { id: '速', name: '速', url: 'wallpapers/58_速.webp', thumb: 'thumbs/58_速.webp' },
+    { id: '铳', name: '铳', url: 'wallpapers/60_铳.webp', thumb: 'thumbs/60_铳.webp' },
+    { id: '墟', name: '墟', url: 'wallpapers/61_墟.webp', thumb: 'thumbs/61_墟.webp' },
+    { id: '翼', name: '翼', url: 'wallpapers/62_翼.webp', thumb: 'thumbs/62_翼.webp' },
+    { id: '初', name: '初', url: 'wallpapers/63_初.webp', thumb: 'thumbs/63_初.webp' },
+    { id: '眠', name: '眠', url: 'wallpapers/64_眠.webp', thumb: 'thumbs/64_眠.webp' },
+    { id: '绯', name: '绯', url: 'wallpapers/65_绯.webp', thumb: 'thumbs/65_绯.webp' },
+    { id: '途', name: '途', url: 'wallpapers/66_途.webp', thumb: 'thumbs/66_途.webp' },
+    { id: '雾', name: '雾', url: 'wallpapers/67_雾.webp', thumb: 'thumbs/67_雾.webp' },
+    { id: '幻', name: '幻', url: 'wallpapers/68_幻.webp', thumb: 'thumbs/68_幻.webp' },
+    { id: '羽', name: '羽', url: 'wallpapers/69_羽.webp', thumb: 'thumbs/69_羽.webp' }
   ].map(item => ({ ...item, type: 'image' }));
 
 (function() {
@@ -8297,7 +8329,7 @@ function getThemeNames() {
 
 function setTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('theme_' + getCurrentLayout(), theme);
+  safeStorage.set('theme_' + getCurrentLayout(), theme);
 
   const themes = getThemes();
   const themeNames = getThemeNames();
@@ -8346,7 +8378,7 @@ function setTheme(theme) {
 
 function loadThemeForLayout(layout) {
   const themes = layout === 'minimal' ? themesMinimal : themesGrid;
-  const savedTheme = localStorage.getItem('theme_' + layout);
+  const savedTheme = safeStorage.get('theme_' + layout);
   let theme = savedTheme;
 
   if (!theme) {
@@ -8397,7 +8429,7 @@ const layoutBtn = layoutToggle.querySelector('.layout-btn');
 
 function setLayout(layout) {
   if (layout === 'grid') layout = 'clear';
-  localStorage.setItem('layout', layout);
+  safeStorage.set('layout', layout);
   document.body.classList.remove('layout-minimal', 'layout-clear');
   if (layout === 'clear') {
     document.body.classList.add('layout-minimal', 'layout-clear');
@@ -8409,7 +8441,7 @@ function setLayout(layout) {
   let isImageBackground = false;
   let savedBackgroundOption = null;
   try {
-    const savedBackground = localStorage.getItem('kisstr_background_picker_selection_v1');
+    const savedBackground = safeStorage.get('kisstr_background_picker_selection_v1');
     savedBackgroundOption = savedBackground ? JSON.parse(savedBackground) : null;
     isImageBackground = !savedBackgroundOption || !!(savedBackgroundOption && savedBackgroundOption.type === 'image' && savedBackgroundOption.url);
   } catch (err) {
@@ -8500,11 +8532,11 @@ function setLayout(layout) {
 }
 
 const layoutDefaultVersion = 'v143-magazine-default';
-if (localStorage.getItem('layoutDefaultVersion') !== layoutDefaultVersion) {
-  localStorage.setItem('layout', 'minimal');
-  localStorage.setItem('layoutDefaultVersion', layoutDefaultVersion);
+if (safeStorage.get('layoutDefaultVersion') !== layoutDefaultVersion) {
+  safeStorage.set('layout', 'minimal');
+  safeStorage.set('layoutDefaultVersion', layoutDefaultVersion);
 }
-const savedLayout = localStorage.getItem('layout') || 'minimal';
+const savedLayout = safeStorage.get('layout') || 'minimal';
 setLayout(savedLayout);
 
 layoutBtn.addEventListener('click', (e) => {
@@ -9249,7 +9281,7 @@ const mbEffectDisplay = {
 
 const mbEffectStorageKey = 'kisstr_music_bar_effect_v1';
 (function initSavedMusicEffect() {
-  const savedEffect = localStorage.getItem(mbEffectStorageKey);
+  const savedEffect = safeStorage.get(mbEffectStorageKey);
   const savedIndex = Number.parseInt(savedEffect, 10);
   if (Number.isInteger(savedIndex) && savedIndex >= 0 && savedIndex < mbEffectNames.length) {
     mbEffect = savedIndex;
@@ -9626,7 +9658,7 @@ function mbUpdateTitles() {
 // 切换效果
 musicFxBtn.addEventListener('click', (e) => {
   mbEffect = (mbEffect + 1) % mbEffectNames.length;
-  localStorage.setItem(mbEffectStorageKey, String(mbEffect));
+  safeStorage.set(mbEffectStorageKey, String(mbEffect));
   mbParticles = [];
   mbUpdateTitles();
   mbResetAutoHide();
@@ -9899,7 +9931,7 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
 
   function saveSelection(option) {
     option = normalizeBackgroundOption(option);
-    localStorage.setItem(storageKey, JSON.stringify(option));
+    safeStorage.set(storageKey, JSON.stringify(option));
   }
 
   function setThemeBackground(option, shouldSave = true) {
@@ -10161,7 +10193,7 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
   }
 
   function restoreSelection() {
-    const saved = localStorage.getItem(storageKey);
+    const saved = safeStorage.get(storageKey);
     if (saved) {
       try {
         const option = JSON.parse(saved);
@@ -10176,9 +10208,9 @@ mbObserver.observe(musicPlay, { attributes: true, attributeFilter: ['class'] });
           return;
         }
         /* 旧引用不存在，清除并使用随机默认 */
-        localStorage.removeItem(storageKey);
+        safeStorage.remove(storageKey);
       } catch (err) {
-        localStorage.removeItem(storageKey);
+        safeStorage.remove(storageKey);
       }
     }
     /* 没有用户选择时，默认从「荷 / 墨 / 锦 / 庭 / 契」中随机一张；用户手动选择后仍按保存值恢复 */
